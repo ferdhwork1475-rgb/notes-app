@@ -124,10 +124,7 @@ export const updateArticle = async (req, res, next) => {
           }
         : article.thumbnail,
     };
-
-    await Article.findOneAndUpdate({ slug: req.params.slug }, updatedData, {
-      returnDocument: "after",
-    });
+    await Article.updateOne({ slug: req.params.slug }, updatedData);
     res.status(200).send("successful");
   } catch (error) {
     console.log(error);

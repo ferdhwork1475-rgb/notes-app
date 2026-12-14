@@ -77,7 +77,7 @@ const AboutPage = () => {
 
               <div className="mt-14 grid grid-cols-2 gap-8 md:grid-cols-4">
                 <div>
-                  <h3 className="text-3xl font-black text-white">500+</h3>
+                  <h3 className="text-3xl font-black text-white">50+</h3>
 
                   <p className="mt-2 text-sm text-slate-400">
                     Published Stories
@@ -85,7 +85,7 @@ const AboutPage = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-3xl font-black text-white">20+</h3>
+                  <h3 className="text-3xl font-black text-white">10+</h3>
 
                   <p className="mt-2 text-sm text-slate-400">News Categories</p>
                 </div>
@@ -449,7 +449,7 @@ const AboutPage = () => {
             <div className="rounded-3xl border border-slate-800 bg-slate-800/50 p-8 text-center">
               <Newspaper className="mx-auto text-red-500" size={40} />
 
-              <h3 className="mt-6 text-5xl font-black">500+</h3>
+              <h3 className="mt-6 text-5xl font-black">50+</h3>
 
               <p className="mt-3 text-slate-400">Published Articles</p>
             </div>
@@ -457,7 +457,7 @@ const AboutPage = () => {
             <div className="rounded-3xl border border-slate-800 bg-slate-800/50 p-8 text-center">
               <Users className="mx-auto text-indigo-400" size={40} />
 
-              <h3 className="mt-6 text-5xl font-black">50K+</h3>
+              <h3 className="mt-6 text-5xl font-black">10K+</h3>
 
               <p className="mt-3 text-slate-400">Monthly Readers</p>
             </div>
@@ -465,7 +465,7 @@ const AboutPage = () => {
             <div className="rounded-3xl border border-slate-800 bg-slate-800/50 p-8 text-center">
               <Globe2 className="mx-auto text-emerald-400" size={40} />
 
-              <h3 className="mt-6 text-5xl font-black">20+</h3>
+              <h3 className="mt-6 text-5xl font-black">10+</h3>
 
               <p className="mt-3 text-slate-400">News Categories</p>
             </div>

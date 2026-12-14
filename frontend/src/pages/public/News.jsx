@@ -129,6 +129,9 @@ const NewsLibrary = () => {
                 <option value="Entertainment">Entertainment</option>
                 <option value="Health">Health</option>
                 <option value="Education">Education</option>
+                <option value="World">World</option>
+                <option value="Science">Science</option>
+                <option value="Other">Other</option>
               </select>
             </div>
           </div>

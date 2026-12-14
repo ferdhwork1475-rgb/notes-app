@@ -90,13 +90,13 @@ const Hero = () => {
 
             <div className="mt-14 grid grid-cols-3 gap-6 border-t border-slate-800 pt-8">
               <div>
-                <h3 className="text-3xl font-black">500+</h3>
+                <h3 className="text-3xl font-black">50+</h3>
 
                 <p className="mt-2 text-sm text-slate-400">Published Stories</p>
               </div>
 
               <div>
-                <h3 className="text-3xl font-black">12</h3>
+                <h3 className="text-3xl font-black">10+</h3>
 
                 <p className="mt-2 text-sm text-slate-400">News Categories</p>
               </div>

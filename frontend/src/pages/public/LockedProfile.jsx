@@ -1,7 +1,9 @@
 import React from "react";
 import { Lock, Sparkles, X } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const LockedProfile = () => {
+  const navigate = useNavigate();
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4">
       <div className="relative w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-2xl">

@@ -1,10 +1,13 @@
 import { toast } from "react-toastify";
 import { useContext } from "react";
-import { AuthContext } from "../context/AuthContext";
+import { 
+  
+  
+ } from "../context/AuthContext";
 import axios from "axios";
 
-const backendAPI = import.meta.env.VITE_BACKEND_API;
-// const backendAPI = "http://localhost:3000/api/"; // Replace with your backend API URL
+// const backendAPI = import.meta.env.VITE_BACKEND_API;
+const backendAPI = "http://localhost:3000/api/"; // Replace with your backend API URL
 
 export const signupUser = async (formData) => {
   try {
@@ -50,6 +53,7 @@ export const verifyUser = async () => {
     });
     return response.data;
   } catch (error) {
+    console.log(error)
     throw error;
   }
 };
@@ -87,7 +91,6 @@ export const finalizeResetPasswordApiCall = async (email, token, password) => {
     return response.data;
   } catch (error) {
     throw error;
-    console.log(error);
   }
 };
 
