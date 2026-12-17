@@ -6,5 +6,7 @@ export const connectDB = async () => {
     console.log("Backend is connected to database")
   } catch (error) {
     console.log("Mongodb error", error);
+
+    throw error;
   }
 };

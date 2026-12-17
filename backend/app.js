@@ -29,25 +29,47 @@ app.get("/", (req, res) => {
 });
 app.use(router);
 
+
 app.use((err, req, res, next) => {
+  console.error("Application error:", err);
+
+  if (res.headersSent) {
+    return next(err);
+  }
+
   const statusCode = err.statusCode || 500;
-  const message = err.message || "Internal Server Error";
+
+  const message =
+    process.env.NODE_ENV === "production" && statusCode === 500
+      ? "Internal Server Error"
+      : err.message || "Internal Server Error";
 
   res.status(statusCode).json({
     success: false,
-    message: message,
-    stack: process.env.NODE_ENV === "production" ? err.stack : {},
+    message,
+    ...(process.env.NODE_ENV !== "production" && {
+      stack: err.stack,
+    }),
   });
 });
 
-try {
-  await connectDB();
 
-  const port = process.env.PORT || 3000;
-  app.listen(port, () => {
-    console.log("Backend server is running");
-  });
-} catch (error) {
-  console.error("Failed to connect to MongoDB", error);
-  process.exit(1);
-}
+
+const startServer = async () => {
+  try {
+    await connectDB();
+
+    const port = process.env.PORT || 3000;
+
+    app.listen(port, () => {
+      console.log(`Backend server is running on port ${port}`);
+    });
+
+  } catch (error) {
+    console.error("Application startup failed:", error);
+
+    process.exit(1);
+  }
+};
+
+startServer();

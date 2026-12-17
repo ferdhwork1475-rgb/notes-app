@@ -1,13 +1,10 @@
 import { toast } from "react-toastify";
 import { useContext } from "react";
-import { 
-  
-  
- } from "../context/AuthContext";
+import {} from "../context/AuthContext";
 import axios from "axios";
 
-// const backendAPI = import.meta.env.VITE_BACKEND_API;
-const backendAPI = "http://localhost:3000/api/"; // Replace with your backend API URL
+const backendAPI = import.meta.env.VITE_BACKEND_API;
+// const backendAPI = "http://localhost:3000/api/"; // Replace with your backend API URL
 
 export const signupUser = async (formData) => {
   try {
@@ -44,7 +41,7 @@ export const logoutUser = async () => {
   } catch (error) {
     throw error;
   }
-}
+};
 
 export const verifyUser = async () => {
   try {
@@ -53,7 +50,7 @@ export const verifyUser = async () => {
     });
     return response.data;
   } catch (error) {
-    console.log(error)
+    console.log(error);
     throw error;
   }
 };
@@ -73,7 +70,7 @@ export const verifyOtpCode = async (email, fullOtpString) => {
   try {
     const response = await axios.post(`${backendAPI}verify-otp`, {
       email,
-      fullOtpString, 
+      fullOtpString,
     });
     return response.data;
   } catch (error) {
